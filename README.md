@@ -1,11 +1,11 @@
 # Amazon Intern Celebrations Webpage
 
-A branded webpage for Amazon intern celebrations featuring upcoming events, quarterly prize engagements, and a tiered reward system.
+A branded webpage for Amazon intern celebrations featuring upcoming events, prize engagements, and a tiered reward system.
 
 ## Features
 
 - Upcoming celebration events across different hub cities
-- Quarterly engagement challenges that unlock on specific dates
+- Engagement challenges that unlock on specific dates
 - Three-tier prize system with Amazon swag
 - Fully responsive design
 - Amazon brand guidelines compliant
@@ -32,10 +32,12 @@ A branded webpage for Amazon intern celebrations featuring upcoming events, quar
 
 ## Engagement Unlock Dates
 
-- Q2 Challenge: April 6th, 2026
-- Q3 Challenge: June 1st, 2026
-- Q4 Challenge: September 1st, 2026
-- Q1 Challenge: December 1st, 2026
+- February 2027: Wed 3rd (Wed-Fri), winners Tue 9th
+- April 2027: Wed 7th (Wed-Fri), winners Tue 13th
+- June 2027: Wed 2nd (Wed-Fri), winners Tue 8th
+- August 2027: Wed 4th (Wed-Fri), winners Tue 10th
+- October 2027: Wed 6th (Wed-Fri), winners Tue 12th
+- December 2027: Wed 1st (Wed-Fri), winners Tue 7th
 
 ## Prize Tiers
 
@@ -62,4 +64,4 @@ A branded webpage for Amazon intern celebrations featuring upcoming events, quar
 
 - Engagement cards automatically unlock on their scheduled dates
 - The tiered prize system rewards based on engagement complexity
-- Additional prizes available through quarterly recognitions
+- Additional prizes available through other recognitions

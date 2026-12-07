@@ -109,7 +109,7 @@ section { margin-bottom: 80px; }
     padding: 28px;
     background: var(--off-white);
     border-radius: 12px;
-    border-left: 5px solid var(---orange);
+    border-left: 5px solid var(--smile-orange);
 }
 .quarter-label {
     display: flex;
@@ -259,8 +259,7 @@ footer {
     padding: 40px 0;
     text-align: center;
 }
-.footer-banner {
-    background: var(--smile-orange);
+.footer-smile {
     width: 120px;
     height: auto;
     filter: brightness(0) saturate(100%) invert(44%) sepia(96%) saturate(2000%) hue-rotate(10deg) brightness(100%) contrast(105%);
@@ -278,4 +277,3 @@ footer {
     .chip { font-size: 16px; padding: 10px 18px; }
     .sticker { display: none; }
 }
-

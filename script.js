@@ -62,8 +62,13 @@ function updateChallenges() {
                 btn.removeAttribute('aria-disabled');
                 btn.onclick = null;
             } else {
-                btn.textContent = 'Link coming soon';
+                // No link added yet: stay locked until one is provided
+                card.classList.remove('open');
+                lockIcon.textContent = '🔒';
+                statusTxt.textContent = 'Locked';
+                btn.textContent = 'Coming soon';
                 btn.className = 'challenge-btn disabled';
+                btn.removeAttribute('href');
                 btn.setAttribute('aria-disabled', 'true');
                 btn.onclick = null;
             }
