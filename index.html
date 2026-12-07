@@ -7,76 +7,81 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
-    <!-- Floating stickers scattered across the page -->
-    <div class="sticker sticker-1" aria-hidden="true"><img src="sticker-corgi.png" alt=""></div>
-    <div class="sticker sticker-2" aria-hidden="true"><img src="sticker-laptop.png" alt=""></div>
-    <div class="sticker sticker-3" aria-hidden="true"><img src="sticker-van.png" alt=""></div>
-    <div class="sticker sticker-4" aria-hidden="true"><img src="sticker-corgi.png" alt=""></div>
-    <div class="sticker sticker-5" aria-hidden="true"><img src="sticker-laptop.png" alt=""></div>
-    <div class="sticker sticker-6" aria-hidden="true"><img src="sticker-van.png" alt=""></div>
-    <div class="sticker sticker-7" aria-hidden="true"><img src="sticker-corgi.png" alt=""></div>
-    <div class="sticker sticker-8" aria-hidden="true"><img src="sticker-laptop.png" alt=""></div>
-
     <header>
-        <img src="header-banner.png" alt="Building the future starts with you — AUTA Intern Celebrations" class="header-banner">
+        <div class="container">
+            <div class="header-content">
+                <div class="smile-logo" aria-label="Amazon Smile Logo">
+                    <svg viewBox="0 0 100 30" width="120" height="36">
+                        <path d="M5,20 Q50,35 95,20" stroke="#FF6200" stroke-width="4" fill="none" stroke-linecap="round"/>
+                        <polygon points="88,14 95,20 86,21" fill="#FF6200"/>
+                    </svg>
+                </div>
+                <h1>Building the future starts with u</h1>
+                <p class="header-subtitle">AUTA Intern Celebrations 2026</p>
+            </div>
+        </div>
     </header>
 
     <main class="container">
 
         <!-- UPCOMING CELEBRATIONS -->
         <section class="events-section" id="events">
-            <h2>Upcoming intern celebrations</h2>
+            <h2>Upcoming celebrations</h2>
             <p class="section-intro">Join fellow interns at in-person celebrations across our global hubs. Find all event details nearer to the time on <a href="https://gather.a2z.com/group/ef3362df-4500-4b6f-9954-9a324a9c1ab9" target="_blank" rel="noopener">Gather</a>.</p>
-
-            <div class="events-gallery">
-                <img src="gallery-1.jpg" alt="BUILD — Building the future starts with U" class="gallery-img">
-                <img src="gallery-2.jpg" alt="Panel discussion at Amazon office" class="gallery-img">
-                <img src="gallery-3.jpg" alt="Leadership principles wall" class="gallery-img">
-                <img src="gallery-4.jpg" alt="Intern celebration group photo" class="gallery-img">
-            </div>
 
             <div class="quarter-events">
                 <h3 class="quarter-label">In-person events</h3>
                 <p class="section-intro">Coming soon...</p>
             </div>
 
+            <div class="events-gallery">
+                <img src="event-1.jpg" alt="BUILD — Building the future starts with U" class="gallery-img">
+                <img src="event-2.jpg" alt="Leadership principles wall" class="gallery-img">
+                <img src="event-3.jpg" alt="Panel discussion" class="gallery-img">
+                <img src="event-4.jpg" alt="Intern celebration group photo" class="gallery-img">
+            </div>
         </section>
 
-        <!-- PRIZE CHALLENGES -->
+        <!-- PRIZE ENGAGEMENTS -->
         <section class="engagements-section" id="engagements">
-            <h2>Intern Prize Challenges</h2>
-            <p class="section-intro">Each challenge round features three challenges across 3 days of the challenge week. Challenges unlock at 00:00 UTC on their day and close at 23:59 UTC on the Friday of that week. Winners are announced the following Tuesday.</p>
+            <h2>Intern prize engagements</h2>
+            <p class="section-intro">Each challenge round features three challenges across Wednesday, Thursday and Friday of the challenge week. Challenges unlock at 00:00 UTC on their day and close at 23:59 UTC on Friday of that week. Winners are announced the following Tuesday.</p>
 
             <!-- February 2027 -->
             <div class="quarter-block">
                 <div class="quarter-header">
                     <h3>February 2027</h3>
-                    <p class="winners-note">🏆 Winners announced: Tuesday 9th February</p>
+                    <p class="winners-note">Winners announced: Tuesday 9th February</p>
                 </div>
                 <div class="challenges-row">
-                    <div class="challenge-card" data-unlock="2027-02-03T00:00:00Z" data-close="2027-02-05T23:59:00Z" data-link="" data-link2="" data-hackathon="true">
+                    <div class="challenge-card" data-unlock="2027-02-03T00:00:00Z" data-close="2027-02-06T00:00:00Z" data-link="">
                         <div class="challenge-day">Wednesday 3rd February</div>
+                        <div class="challenge-tier tier-1-badge">Tier 1</div>
                         <div class="challenge-status">
                             <span class="lock-icon">🔒</span>
                             <span class="status-text">Locked</span>
                         </div>
+                        <p class="challenge-desc">Complete the Wednesday challenge to win a Tier 1 prize.</p>
                         <a class="challenge-btn disabled" aria-disabled="true">Coming soon</a>
                     </div>
-                    <div class="challenge-card" data-unlock="2027-02-04T00:00:00Z" data-close="2027-02-05T23:59:00Z" data-link="">
+                    <div class="challenge-card" data-unlock="2027-02-04T00:00:00Z" data-close="2027-02-06T00:00:00Z" data-link="">
                         <div class="challenge-day">Thursday 4th February</div>
+                        <div class="challenge-tier tier-2-badge">Tier 2</div>
                         <div class="challenge-status">
                             <span class="lock-icon">🔒</span>
                             <span class="status-text">Locked</span>
                         </div>
+                        <p class="challenge-desc">Complete the Thursday challenge to win a Tier 2 prize.</p>
                         <a class="challenge-btn disabled" aria-disabled="true">Coming soon</a>
                     </div>
-                    <div class="challenge-card" data-unlock="2027-02-05T00:00:00Z" data-close="2027-02-05T23:59:00Z" data-link="">
+                    <div class="challenge-card" data-unlock="2027-02-05T00:00:00Z" data-close="2027-02-06T00:00:00Z" data-link="">
                         <div class="challenge-day">Friday 5th February</div>
+                        <div class="challenge-tier tier-3-badge">Tier 3</div>
                         <div class="challenge-status">
                             <span class="lock-icon">🔒</span>
                             <span class="status-text">Locked</span>
                         </div>
+                        <p class="challenge-desc">Complete the Friday challenge to win a Tier 3 prize.</p>
                         <a class="challenge-btn disabled" aria-disabled="true">Coming soon</a>
                     </div>
                 </div>
@@ -86,31 +91,37 @@
             <div class="quarter-block">
                 <div class="quarter-header">
                     <h3>April 2027</h3>
-                    <p class="winners-note">🏆 Winners announced: Tuesday 13th April</p>
+                    <p class="winners-note">Winners announced: Tuesday 13th April</p>
                 </div>
                 <div class="challenges-row">
-                    <div class="challenge-card" data-unlock="2027-04-07T00:00:00Z" data-close="2027-04-09T23:59:00Z" data-link="" data-link2="" data-hackathon="true">
+                    <div class="challenge-card" data-unlock="2027-04-07T00:00:00Z" data-close="2027-04-10T00:00:00Z" data-link="">
                         <div class="challenge-day">Wednesday 7th April</div>
+                        <div class="challenge-tier tier-1-badge">Tier 1</div>
                         <div class="challenge-status">
                             <span class="lock-icon">🔒</span>
                             <span class="status-text">Locked</span>
                         </div>
+                        <p class="challenge-desc">Complete the Wednesday challenge to win a Tier 1 prize.</p>
                         <a class="challenge-btn disabled" aria-disabled="true">Coming soon</a>
                     </div>
-                    <div class="challenge-card" data-unlock="2027-04-08T00:00:00Z" data-close="2027-04-09T23:59:00Z" data-link="">
+                    <div class="challenge-card" data-unlock="2027-04-08T00:00:00Z" data-close="2027-04-10T00:00:00Z" data-link="">
                         <div class="challenge-day">Thursday 8th April</div>
+                        <div class="challenge-tier tier-2-badge">Tier 2</div>
                         <div class="challenge-status">
                             <span class="lock-icon">🔒</span>
                             <span class="status-text">Locked</span>
                         </div>
+                        <p class="challenge-desc">Complete the Thursday challenge to win a Tier 2 prize.</p>
                         <a class="challenge-btn disabled" aria-disabled="true">Coming soon</a>
                     </div>
-                    <div class="challenge-card" data-unlock="2027-04-09T00:00:00Z" data-close="2027-04-09T23:59:00Z" data-link="">
+                    <div class="challenge-card" data-unlock="2027-04-09T00:00:00Z" data-close="2027-04-10T00:00:00Z" data-link="">
                         <div class="challenge-day">Friday 9th April</div>
+                        <div class="challenge-tier tier-3-badge">Tier 3</div>
                         <div class="challenge-status">
                             <span class="lock-icon">🔒</span>
                             <span class="status-text">Locked</span>
                         </div>
+                        <p class="challenge-desc">Complete the Friday challenge to win a Tier 3 prize.</p>
                         <a class="challenge-btn disabled" aria-disabled="true">Coming soon</a>
                     </div>
                 </div>
@@ -120,31 +131,37 @@
             <div class="quarter-block">
                 <div class="quarter-header">
                     <h3>June 2027</h3>
-                    <p class="winners-note">🏆 Winners announced: Tuesday 8th June</p>
+                    <p class="winners-note">Winners announced: Tuesday 8th June</p>
                 </div>
                 <div class="challenges-row">
-                    <div class="challenge-card" data-unlock="2027-06-02T00:00:00Z" data-close="2027-06-04T23:59:00Z" data-link="" data-link2="" data-hackathon="true">
+                    <div class="challenge-card" data-unlock="2027-06-02T00:00:00Z" data-close="2027-06-05T00:00:00Z" data-link="">
                         <div class="challenge-day">Wednesday 2nd June</div>
+                        <div class="challenge-tier tier-1-badge">Tier 1</div>
                         <div class="challenge-status">
                             <span class="lock-icon">🔒</span>
                             <span class="status-text">Locked</span>
                         </div>
+                        <p class="challenge-desc">Complete the Wednesday challenge to win a Tier 1 prize.</p>
                         <a class="challenge-btn disabled" aria-disabled="true">Coming soon</a>
                     </div>
-                    <div class="challenge-card" data-unlock="2027-06-03T00:00:00Z" data-close="2027-06-04T23:59:00Z" data-link="">
+                    <div class="challenge-card" data-unlock="2027-06-03T00:00:00Z" data-close="2027-06-05T00:00:00Z" data-link="">
                         <div class="challenge-day">Thursday 3rd June</div>
+                        <div class="challenge-tier tier-2-badge">Tier 2</div>
                         <div class="challenge-status">
                             <span class="lock-icon">🔒</span>
                             <span class="status-text">Locked</span>
                         </div>
+                        <p class="challenge-desc">Complete the Thursday challenge to win a Tier 2 prize.</p>
                         <a class="challenge-btn disabled" aria-disabled="true">Coming soon</a>
                     </div>
-                    <div class="challenge-card" data-unlock="2027-06-04T00:00:00Z" data-close="2027-06-04T23:59:00Z" data-link="">
+                    <div class="challenge-card" data-unlock="2027-06-04T00:00:00Z" data-close="2027-06-05T00:00:00Z" data-link="">
                         <div class="challenge-day">Friday 4th June</div>
+                        <div class="challenge-tier tier-3-badge">Tier 3</div>
                         <div class="challenge-status">
                             <span class="lock-icon">🔒</span>
                             <span class="status-text">Locked</span>
                         </div>
+                        <p class="challenge-desc">Complete the Friday challenge to win a Tier 3 prize.</p>
                         <a class="challenge-btn disabled" aria-disabled="true">Coming soon</a>
                     </div>
                 </div>
@@ -154,31 +171,37 @@
             <div class="quarter-block">
                 <div class="quarter-header">
                     <h3>August 2027</h3>
-                    <p class="winners-note">🏆 Winners announced: Tuesday 10th August</p>
+                    <p class="winners-note">Winners announced: Tuesday 10th August</p>
                 </div>
                 <div class="challenges-row">
-                    <div class="challenge-card" data-unlock="2027-08-04T00:00:00Z" data-close="2027-08-06T23:59:00Z" data-link="" data-link2="" data-hackathon="true">
+                    <div class="challenge-card" data-unlock="2027-08-04T00:00:00Z" data-close="2027-08-07T00:00:00Z" data-link="">
                         <div class="challenge-day">Wednesday 4th August</div>
+                        <div class="challenge-tier tier-1-badge">Tier 1</div>
                         <div class="challenge-status">
                             <span class="lock-icon">🔒</span>
                             <span class="status-text">Locked</span>
                         </div>
+                        <p class="challenge-desc">Complete the Wednesday challenge to win a Tier 1 prize.</p>
                         <a class="challenge-btn disabled" aria-disabled="true">Coming soon</a>
                     </div>
-                    <div class="challenge-card" data-unlock="2027-08-05T00:00:00Z" data-close="2027-08-06T23:59:00Z" data-link="">
+                    <div class="challenge-card" data-unlock="2027-08-05T00:00:00Z" data-close="2027-08-07T00:00:00Z" data-link="">
                         <div class="challenge-day">Thursday 5th August</div>
+                        <div class="challenge-tier tier-2-badge">Tier 2</div>
                         <div class="challenge-status">
                             <span class="lock-icon">🔒</span>
                             <span class="status-text">Locked</span>
                         </div>
+                        <p class="challenge-desc">Complete the Thursday challenge to win a Tier 2 prize.</p>
                         <a class="challenge-btn disabled" aria-disabled="true">Coming soon</a>
                     </div>
-                    <div class="challenge-card" data-unlock="2027-08-06T00:00:00Z" data-close="2027-08-06T23:59:00Z" data-link="">
+                    <div class="challenge-card" data-unlock="2027-08-06T00:00:00Z" data-close="2027-08-07T00:00:00Z" data-link="">
                         <div class="challenge-day">Friday 6th August</div>
+                        <div class="challenge-tier tier-3-badge">Tier 3</div>
                         <div class="challenge-status">
                             <span class="lock-icon">🔒</span>
                             <span class="status-text">Locked</span>
                         </div>
+                        <p class="challenge-desc">Complete the Friday challenge to win a Tier 3 prize.</p>
                         <a class="challenge-btn disabled" aria-disabled="true">Coming soon</a>
                     </div>
                 </div>
@@ -188,31 +211,37 @@
             <div class="quarter-block">
                 <div class="quarter-header">
                     <h3>October 2027</h3>
-                    <p class="winners-note">🏆 Winners announced: Tuesday 12th October</p>
+                    <p class="winners-note">Winners announced: Tuesday 12th October</p>
                 </div>
                 <div class="challenges-row">
-                    <div class="challenge-card" data-unlock="2027-10-06T00:00:00Z" data-close="2027-10-08T23:59:00Z" data-link="" data-link2="" data-hackathon="true">
+                    <div class="challenge-card" data-unlock="2027-10-06T00:00:00Z" data-close="2027-10-09T00:00:00Z" data-link="">
                         <div class="challenge-day">Wednesday 6th October</div>
+                        <div class="challenge-tier tier-1-badge">Tier 1</div>
                         <div class="challenge-status">
                             <span class="lock-icon">🔒</span>
                             <span class="status-text">Locked</span>
                         </div>
+                        <p class="challenge-desc">Complete the Wednesday challenge to win a Tier 1 prize.</p>
                         <a class="challenge-btn disabled" aria-disabled="true">Coming soon</a>
                     </div>
-                    <div class="challenge-card" data-unlock="2027-10-07T00:00:00Z" data-close="2027-10-08T23:59:00Z" data-link="">
+                    <div class="challenge-card" data-unlock="2027-10-07T00:00:00Z" data-close="2027-10-09T00:00:00Z" data-link="">
                         <div class="challenge-day">Thursday 7th October</div>
+                        <div class="challenge-tier tier-2-badge">Tier 2</div>
                         <div class="challenge-status">
                             <span class="lock-icon">🔒</span>
                             <span class="status-text">Locked</span>
                         </div>
+                        <p class="challenge-desc">Complete the Thursday challenge to win a Tier 2 prize.</p>
                         <a class="challenge-btn disabled" aria-disabled="true">Coming soon</a>
                     </div>
-                    <div class="challenge-card" data-unlock="2027-10-08T00:00:00Z" data-close="2027-10-08T23:59:00Z" data-link="">
+                    <div class="challenge-card" data-unlock="2027-10-08T00:00:00Z" data-close="2027-10-09T00:00:00Z" data-link="">
                         <div class="challenge-day">Friday 8th October</div>
+                        <div class="challenge-tier tier-3-badge">Tier 3</div>
                         <div class="challenge-status">
                             <span class="lock-icon">🔒</span>
                             <span class="status-text">Locked</span>
                         </div>
+                        <p class="challenge-desc">Complete the Friday challenge to win a Tier 3 prize.</p>
                         <a class="challenge-btn disabled" aria-disabled="true">Coming soon</a>
                     </div>
                 </div>
@@ -222,31 +251,37 @@
             <div class="quarter-block">
                 <div class="quarter-header">
                     <h3>December 2027</h3>
-                    <p class="winners-note">🏆 Winners announced: Tuesday 7th December</p>
+                    <p class="winners-note">Winners announced: Tuesday 7th December</p>
                 </div>
                 <div class="challenges-row">
-                    <div class="challenge-card" data-unlock="2027-12-01T00:00:00Z" data-close="2027-12-03T23:59:00Z" data-link="" data-link2="" data-hackathon="true">
+                    <div class="challenge-card" data-unlock="2027-12-01T00:00:00Z" data-close="2027-12-04T00:00:00Z" data-link="">
                         <div class="challenge-day">Wednesday 1st December</div>
+                        <div class="challenge-tier tier-1-badge">Tier 1</div>
                         <div class="challenge-status">
                             <span class="lock-icon">🔒</span>
                             <span class="status-text">Locked</span>
                         </div>
+                        <p class="challenge-desc">Complete the Wednesday challenge to win a Tier 1 prize.</p>
                         <a class="challenge-btn disabled" aria-disabled="true">Coming soon</a>
                     </div>
-                    <div class="challenge-card" data-unlock="2027-12-02T00:00:00Z" data-close="2027-12-03T23:59:00Z" data-link="">
+                    <div class="challenge-card" data-unlock="2027-12-02T00:00:00Z" data-close="2027-12-04T00:00:00Z" data-link="">
                         <div class="challenge-day">Thursday 2nd December</div>
+                        <div class="challenge-tier tier-2-badge">Tier 2</div>
                         <div class="challenge-status">
                             <span class="lock-icon">🔒</span>
                             <span class="status-text">Locked</span>
                         </div>
+                        <p class="challenge-desc">Complete the Thursday challenge to win a Tier 2 prize.</p>
                         <a class="challenge-btn disabled" aria-disabled="true">Coming soon</a>
                     </div>
-                    <div class="challenge-card" data-unlock="2027-12-03T00:00:00Z" data-close="2027-12-03T23:59:00Z" data-link="">
+                    <div class="challenge-card" data-unlock="2027-12-03T00:00:00Z" data-close="2027-12-04T00:00:00Z" data-link="">
                         <div class="challenge-day">Friday 3rd December</div>
+                        <div class="challenge-tier tier-3-badge">Tier 3</div>
                         <div class="challenge-status">
                             <span class="lock-icon">🔒</span>
                             <span class="status-text">Locked</span>
                         </div>
+                        <p class="challenge-desc">Complete the Friday challenge to win a Tier 3 prize.</p>
                         <a class="challenge-btn disabled" aria-disabled="true">Coming soon</a>
                     </div>
                 </div>
@@ -254,21 +289,69 @@
 
         </section>
 
-        <!-- PRIZES -->
+        <!-- PRIZE TIERS -->
         <section class="prizes-section" id="prizes">
-            <h2>Prizes</h2>
-            <p class="section-intro">Each prize challenge will have several winners globally, the SWAG items will depend on the difficulty of the challenges, so stay tuned!!</p>
-            <p class="prize-note">All winners will find out the following Tuesday, so keep checking that mailbox! 📬</p>
-            <p class="section-intro">Coming soon...</p>
-            <div class="prize-stickers">
-                <p class="section-intro">Image coming soon...</p>
+            <h2>Prize tiers</h2>
+            <p class="section-intro">Each prize engagement uses a tiered system based on the complexity and cadence of the challenge. Prizes can also be awarded from other recognitions, so stay tuned!</p>
+            <p class="prize-note">⚠️ Winners may choose <strong>one item</strong> from their winning tier. Your selection will be confirmed in the winnings notification.</p>
+
+            <div class="tiers-grid">
+                <div class="tier-card tier-1">
+                    <div class="tier-badge tier-1-badge">Tier 1</div>
+                    <h3>Premium swag</h3>
+                    <p class="tier-day">Monday challenges</p>
+                    <ul class="prize-list">
+                        <li>Hoodie</li>
+                        <li>Water bottle</li>
+                        <li>Baseball cap</li>
+                    </ul>
+                    <p class="pick-one">Pick 1 item</p>
+                </div>
+
+                <div class="tier-card tier-2">
+                    <div class="tier-badge tier-2-badge">Tier 2</div>
+                    <h3>Essential gear</h3>
+                    <p class="tier-day">Tuesday challenges</p>
+                    <ul class="prize-list">
+                        <li>T-shirt</li>
+                        <li>Mug</li>
+                        <li>Tote bag</li>
+                    </ul>
+                    <p class="pick-one">Pick 1 item</p>
+                </div>
+
+                <div class="tier-card tier-3">
+                    <div class="tier-badge tier-3-badge">Tier 3</div>
+                    <h3>Everyday items</h3>
+                    <p class="tier-day">Wednesday challenges</p>
+                    <ul class="prize-list">
+                        <li>Stress reliever</li>
+                        <li>Sticker pack</li>
+                        <li>Lanyard</li>
+                    </ul>
+                    <p class="pick-one">Pick 1 item</p>
+                </div>
             </div>
         </section>
     </main>
 
+    <!-- CROSSWORD MODAL -->
+    <div class="modal-overlay" id="crosswordModal" role="dialog" aria-modal="true" aria-labelledby="crosswordTitle" hidden>
+        <div class="modal">
+            <button class="modal-close" aria-label="Close crossword">&times;</button>
+            <h2 id="crosswordTitle">AUTA Crossword</h2>
+            <p class="modal-subtitle">Solve the crossword below, then submit your answers via the link.</p>
+            <div class="crossword-container" id="crosswordContainer">
+                <!-- Crossword grid rendered by JS -->
+            </div>
+            <div class="crossword-clues" id="crosswordClues"></div>
+            <a id="crosswordSubmitLink" class="challenge-btn active" href="#" target="_blank" rel="noopener">Submit your answers</a>
+        </div>
+    </div>
+
     <footer>
-        <div class="footer-banner">
-            <img src="amazon-smile.png" alt="Amazon Smile" class="footer-smile">
+        <div class="container">
+            <p>&copy; 2026 Amazon. All rights reserved.</p>
         </div>
     </footer>
 
