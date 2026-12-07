@@ -32,12 +32,12 @@ A branded webpage for Amazon intern celebrations featuring upcoming events, priz
 
 ## Engagement Unlock Dates
 
-- February 2027: Wed 3rd (Wed-Fri), winners Tue 9th
-- April 2027: Wed 7th (Wed-Fri), winners Tue 13th
-- June 2027: Wed 2nd (Wed-Fri), winners Tue 8th
-- August 2027: Wed 4th (Wed-Fri), winners Tue 10th
-- October 2027: Wed 6th (Wed-Fri), winners Tue 12th
-- December 2027: Wed 1st (Wed-Fri), winners Tue 7th
+- February 2027: Wednesday 3rd, winners Tue 9th
+- April 2027: Wednesday 7th, winners Tue 13th
+- June 2027: Wednesday 2nd, winners Tue 8th
+- August 2027: Wednesday 4th, winners Tue 10th
+- October 2027: Wednesday 6th, winners Tue 12th
+- December 2027: Wednesday 1st, winners Tue 7th
 
 ## Prize Tiers
 
